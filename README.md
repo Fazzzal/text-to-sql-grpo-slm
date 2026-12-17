@@ -2,7 +2,7 @@
 
 End-to-end reinforcement learning post-training pipeline for a **1.5B-parameter small language model** on the **Spider** Text-to-SQL benchmark using **4-bit QLoRA** and **Group Relative Policy Optimization (GRPO)** with a deterministic, sandboxed SQLite execution verifier—trained and evaluated entirely on a single **free-tier Kaggle T4 GPU (16 GB VRAM)**.
 
-**Links:** [Live Benchmark Explorer (Streamlit)](#) · [Winning LoRA Adapter (Hugging Face)](#) · [Kaggle Notebooks](#)
+**Links:** [Live Benchmark Explorer (Streamlit)](https://text-to-sql-grpo-slm.streamlit.app) · [Winning LoRA Adapter (Hugging Face)](https://huggingface.co/Fazzzal/qwen2.5-coder-1.5b-spider-sft-targeted-grpo)
 
 ---
 
