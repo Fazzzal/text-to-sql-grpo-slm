@@ -1,0 +1,4 @@
+run_name,n,format_pct,valid_sql_pct,ex_acc_pct,med_ms
+base_zero_shot,1034,0.0,70.89,42.94,2818.8
+qlora_sft,1034,0.0,84.14,62.57,917.7
+sft_targeted_grpo,1034,0.0,86.17,63.73,889.3

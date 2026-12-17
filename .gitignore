@@ -1,0 +1,17 @@
+# Local env & caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.streamlit/secrets.toml
+
+# Large datasets & model weights (host weights on Hugging Face Hub instead)
+spider_data/
+sft_merged_fp16/
+tmp_sft_merged_fp16/
+*_checkpoints/
+*_adapter/
+*.safetensors
+*.jsonl
+.idea/

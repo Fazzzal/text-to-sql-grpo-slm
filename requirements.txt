@@ -1,0 +1,5 @@
+streamlit>=1.38.0
+duckdb>=1.2.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
